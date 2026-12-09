@@ -2,10 +2,9 @@
 
 Native Android (Kotlin + Jetpack Compose) companion app for **Aurorah Kuils River CAN**, built for the
 XISD6329 / WIL 3A Task 2 submission. It implements the mobile side of the "Aurorah Digital Hub" designed in Task 1 and
-talks to the **same hosted PHP API and MySQL database as the website** (repository: `aurorah-hub-web`).
+talks to the **same hosted PHP API and MySQL database as the website** (repository: `https://github.com/st10461013/Aurorah-Hub-website.git`).
 
-> Demo video: **ADD UNLISTED YOUTUBE LINK HERE**
-> Website and API repository: **ADD LINK HERE**
+> Website and API repository: ttps://github.com/st10461013/Aurorah-Hub-website.git
 
 ## Purpose
 Aurorah coordinates volunteers, food-parcel requests and donations through Facebook posts, Google Forms and WhatsApp.
@@ -74,8 +73,6 @@ Plan (Azure DevOps board) -> Code (GitHub) -> Build and Test (GitHub Actions) ->
 In-app: Settings > Help and user guide. Full manual: [USER_GUIDE.md](USER_GUIDE.md).
 `website-update/app-download-section.html` is superseded by the "Get the app" section already built into the new website's home page.
 
-## Screenshots
-See `docs/screenshots/` (embed here: `![Home](docs/screenshots/03-home.png)`).
 
 ## References
 * Square (2025) *Retrofit*. https://square.github.io/retrofit/
