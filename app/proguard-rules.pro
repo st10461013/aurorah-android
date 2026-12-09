@@ -1,0 +1,1 @@
+-keep class za.org.aurorah.hub.data.** { *; }

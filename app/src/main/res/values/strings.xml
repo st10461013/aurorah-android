@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Aurorah Hub</string>
+    <!-- OAuth *Web* client ID from Google Cloud Console (also set in the PHP api/config.php) -->
+    <string name="google_web_client_id" translatable="false">YOUR_WEB_CLIENT_ID.apps.googleusercontent.com</string>
+</resources>
